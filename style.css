@@ -1,0 +1,66 @@
+:root {
+    --bmw-blue: #1c69d4;
+    --bmw-dark: #111418;
+    --bmw-light: #f5f7fa;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bmw-light);
+    color: #222;
+  }
+  
+  .navbar-brand span.badge-eng {
+    background-color: var(--bmw-blue);
+    color: #fff;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-right: 8px;
+  }
+  
+  .hero-section {
+    background: linear-gradient(rgba(17, 20, 24, 0.75), rgba(17, 20, 24, 0.85)),
+                url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+    color: #fff;
+    padding: 110px 0;
+  }
+  
+  .section-title {
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 30px;
+  }
+  
+  .section-title::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 4px;
+    background: var(--bmw-blue);
+    margin: 8px auto 0;
+    border-radius: 2px;
+  }
+  
+  .car-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  .car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+  }
+  
+  .car-card img {
+    height: 210px;
+    object-fit: cover;
+  }
+  
+  footer {
+    background-color: var(--bmw-dark);
+    color: #ccc;
+  }
